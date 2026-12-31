@@ -45,5 +45,6 @@ Em Settings > Domains, adicione o domínio e copie para o Registro.br os registr
 - [ ] CRO do Dr. Olímpio (procure "CRO-MG a confirmar" no `index.html`)
 - [ ] Responsável técnico e CRO da clínica (procure "a confirmar" no rodapé)
 - [ ] Autorização de uso de imagem dos três dentistas
-- [ ] Número de WhatsApp conferido (procure `5531973412870`)
+- [ ] WhatsApp da recepção conferido (procure `5531973412870`)
+- [ ] WhatsApp de urgência do Dr. Guilherme conferido (procure `5531992213776`)
 - [ ] Fotos originais em alta resolução, com os mesmos nomes de arquivo em `img/`
